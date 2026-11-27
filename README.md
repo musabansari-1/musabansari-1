@@ -14,7 +14,7 @@
 
 I'm a full-stack developer focused on building real-world products from idea to production.
 
-I work across frontend, backend, databases, cloud deployment, and AI integrations.
+I work across frontend, backend, databases, cloud deployment and AI/ML.
 
 - 🧠 Interested in **AI products, SaaS, LLM integrations, RAG, and automation**
 - 💻 I enjoy working with **Next.js, React, FastAPI, Node.js, PostgreSQL, Docker, and AWS**
