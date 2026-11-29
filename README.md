@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Musab Zahid Ansari</h1>
 
 <h3 align="center">
-  A Full-Stack Developer building production-ready web apps and SaaS and AI products
+  A Full-Stack Developer building production-ready web apps and AI products
 </h3>
 
 <p align="center">
