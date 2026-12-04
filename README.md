@@ -92,7 +92,7 @@ Production web platform with quiz funnel, authentication, payments, video access
 
 ## 🤝 Let's Connect
 
-I'm always open to connecting with builders, founders, developers, and people working on interesting products.
+I'm open to connecting with builders, founders, developers, and people working on interesting products.
 
 <p>
   <a href="https://musabansari.vercel.app" target="_blank">
